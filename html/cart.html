@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart</title>
+
+    <link rel="stylesheet"
+          href="../css/style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+
+<body>
+
+<script src="../js/cart.js"></script>
+<header>
+
+    <div class="log">
+
+        <img src="../assets/logo.png" alt="Logo">
+
+    </div>
+
+
+    <nav>
+
+        <ul>
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="shop.html">Shop</a>
+            </li>
+
+            <li>
+                <a href="about.html">About</a>
+            </li>
+
+            <li>
+                <a href="latest.html">Latest</a>
+            </li>
+
+            <li>
+                <a href="contant.html">Contact</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+    <i class="fa-brands fa-sistrix"></i>
+
+    <i class="fa-regular fa-user"></i>
+
+
+    <a href="cart.html" class="cart-link">
+
+        <i class="fa-solid fa-cart-shopping"></i>
+
+        <span class="cart-count">0</span>
+
+    </a>
+
+</header>
+
+
+
+<section class="cart" style="margin-top:180px;">
+
+
+    <div class="cart-heading">
+
+        <div>Product</div>
+
+        <div>Price</div>
+
+        <div>Quantity</div>
+
+        <div>Total</div>
+
+    </div>
+
+
+    <!-- JavaScript products yahan add karegi -->
+
+    <div id="cartItems"></div>
+
+
+    <div class="subtotal">
+
+        Subtotal:
+
+        <span id="subtotal"
+              style="margin-left:20px;">
+
+            $ 0
+
+        </span>
+
+    </div>
+
+
+    <div class="cart-buttons">
+
+        <button onclick="window.location.href='shop.html'">
+            CONTINUE SHOPPING
+        </button>
+
+        <button onclick="checkout()">
+            CHECKOUT
+        </button>
+
+    </div>
+
+
+</section>
+
+
+
+<footer class="footer">
+
+    <div class="footer-box">
+
+        <img src="../assets/logo.png" alt="Logo">
+
+        <p>
+            Asorem ipsum adipolor sdit amet,
+            consectetur adipisicing elitcf sed
+            do eiusmod tem.
+        </p>
+
+    </div>
+
+
+    <div class="footer-box">
+
+        <h1>Quick Links</h1>
+
+        <p>About</p>
+        <p>Offers & Discounts</p>
+        <p>Get Coupon</p>
+        <p>Contact Us</p>
+
+    </div>
+
+
+    <div class="footer-box">
+
+        <h1>New Products</h1>
+
+        <p>Woman Cloth</p>
+        <p>Fashion Accessories</p>
+        <p>Man Accessories</p>
+        <p>Rubber made Toys</p>
+
+    </div>
+
+
+    <div class="footer-box">
+
+        <h1>Support</h1>
+
+        <p>Frequently Asked Questions</p>
+        <p>Terms & Conditions</p>
+        <p>Privacy Policy</p>
+        <p>Report a Payment Issue</p>
+
+    </div>
+
+</footer>
+
+
+
+<script src="../js/cart.js"></script>
+
+
+<script>
+
+function checkout() {
+
+    if (cart.length === 0) {
+
+        alert("Your cart is empty!");
+
+        return;
+
+    }
+
+    alert("Checkout system coming soon 🚀");
+
+}
+
+</script>
+
+
+</body>
+
+</html>
+```
